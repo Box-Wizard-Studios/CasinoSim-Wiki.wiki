@@ -1,7 +1,7 @@
 This is information is regarding the placement system:
 The placement system allows players to design, order and build their casino as they wish. 
 
-The placement system can be activated by opening the [Build Menu](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/UI:-Build-menu) Ui and selecting an object to place. When placed a "Ghost" of the object will be left in its place and a order for the item will be added to the next [Delivery](url) Once the delivery arrives, players and or AI workers (if unlocked) can pickup the box and deliver it to the "Ghost" location to build the object. 
+The placement system can be activated by opening the [Build Menu](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/UI:-Build-menu) Ui and selecting an object to place. When placed a "Ghost" of the object will be left in its place and a order for the item will be added to the next [Delivery](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Mechanic:-Delivery-System) Once the delivery arrives, players and or AI workers (if unlocked) can pickup the box and deliver it to the "Ghost" location to build the object. 
 
 ***
 **Ghost Mode:** Ghost mode is a state where a "fake" ghost version of the object is shown to the player, this is used to represent where the built item will sit, its size, color and more. Players can use this a reference.  
