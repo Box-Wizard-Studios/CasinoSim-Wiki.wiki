@@ -1,0 +1,1 @@
+Machines can be operated by customers, so long as there is power to it.
