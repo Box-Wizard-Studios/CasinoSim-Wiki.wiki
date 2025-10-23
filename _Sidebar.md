@@ -15,7 +15,7 @@
 > [Narrative Overview](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Narrative-Overview)  
 
 ## User Interface
->
+> [Build Menu UI](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/UI:-Build-menu)
 
 ## Stretch Goals
 > [Money Laundering](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Stretch-Goal:-Money-Laundering)  
