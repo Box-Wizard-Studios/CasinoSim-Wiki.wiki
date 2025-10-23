@@ -1,11 +1,12 @@
 # Welcome to the CasinoSim wiki!
 
 ## Mechanics
-> [Placement System](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Mechanic:-Placing-System)  
->> [Furniture Attributes](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Attributes)  
+> [Placement System](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Mechanic:-Placing-System)
+>> [Furniture Attributes](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Attributes)
 >>> [Furniture Type: Machine](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Machine)  
 >>> [Furniture Type: Table](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Table)  
 >>> [Furniture Type: Sign](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Sign)  
+
 > [Customers](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customers)  
 >> [Customer Needs & Dependency](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer-Needs-&-Dependency)  
 
