@@ -1,1 +1,1 @@
-This is information regarding the placement system
+This is information is regarding the placement system
