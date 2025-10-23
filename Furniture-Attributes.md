@@ -5,7 +5,7 @@ Affects likelihood of [customer](https://github.com/Box-Wizard-Studios/CasinoSim
 Determines how many customers can interact at once.
 
 # Needs Fulfilled
-A list of [needs](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer-Needs-&-Dependency). Helps [customers](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer) decide whether to interact.
+A list of [needs](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer-Needs-&-Dependency). Helps [customers](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customers) decide whether to interact.
 
 # Stat Alterations
 A list what what [needs & dependencies](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer-Needs-&-Dependency) are increased after a customer interacts, and by how much.
