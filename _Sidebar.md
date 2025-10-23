@@ -14,6 +14,8 @@
 ## Narrative
 > [Narrative Overview](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Narrative-Overview)  
 
+## User Interface
+>
 
 ## Stretch Goals
 > [Money Laundering](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Stretch-Goal:-Money-Laundering)  
