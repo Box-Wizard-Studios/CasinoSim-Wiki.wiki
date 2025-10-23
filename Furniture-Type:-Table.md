@@ -1,0 +1,1 @@
+Requires an Employee or Player assigned, or will be inactive.
