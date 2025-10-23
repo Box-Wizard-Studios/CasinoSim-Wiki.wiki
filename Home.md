@@ -1,4 +1,7 @@
 Welcome to the CasinoSim wiki!
 
 Mechanics:
-Placement system:
+[Placement System: ](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Mechanic:-Placing-System)
+
+
+Narrative:
