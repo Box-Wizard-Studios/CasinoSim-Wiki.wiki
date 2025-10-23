@@ -6,4 +6,4 @@
 
 
 ## Narrative:
-### [Narrative Overview](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Narrative-Overview)
+> [Narrative Overview](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Narrative-Overview)
