@@ -17,4 +17,4 @@ A list of [supplies] that will be consumed each interaction. If there is less th
 A list of [supplies] that will be generated each interaction, including the randomisation formula.
 
 # Furniture Type
-[Machine], [Table], or [Sign]. Determines additional requirements for the furniture to be used.
+[Machine](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Machine), [Table](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Table), or [Sign](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Sign). Determines additional requirements for the furniture to be used.
