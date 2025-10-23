@@ -1,0 +1,1 @@
+Always active. When interacted with, redirects the customer to a different piece of furniture.
