@@ -3,6 +3,7 @@
 ## Mechanics
 > [Placement System](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Mechanic:-Placing-System)
 >> [Furniture Type: Machine](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Furniture-Type:-Machine)
+> [Customer Needs & Dependency}(https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Customer-Needs-&-Dependency)
 
 
 ## Narrative
