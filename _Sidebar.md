@@ -11,4 +11,5 @@
 
 ## Stretch Goals
 > [Money Laundering](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Stretch-Goal:-Money-Laundering)
+
 > [Police Interactions](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/Stretch-Goal:-Police-Interactions)
