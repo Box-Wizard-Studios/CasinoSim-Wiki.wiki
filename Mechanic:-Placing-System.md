@@ -1,6 +1,6 @@
 This is information is regarding the placement system
 
-The placement system can be activated by opening the build menu
+The placement system can be activated by opening the [Build Menu](https://github.com/Box-Wizard-Studios/CasinoSim-Wiki/wiki/UI:-Build-menu) Ui and selecting an object to place
 
 ### Flowcharts
 Placement system:  
