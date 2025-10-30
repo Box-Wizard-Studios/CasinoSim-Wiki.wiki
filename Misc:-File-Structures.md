@@ -24,6 +24,9 @@ Updates:
 **Note** Users must also copy their text from the submit to also submit in the appropriate discord channel located in our team server.
 It is important to follow this as it helps keep things sane for all people :)
 
+## File Structures:
+
+## File Naming:
 
 
 
